@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.vscode/
+.env
+.env.*
+data/
+output/
+*.db
+*.sqlite*
+*.csv
+*.xlsx
+*.log
